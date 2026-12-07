@@ -58,3 +58,22 @@ html[dir=rtl] body{font-family:"Noto Sans Arabic","Inter",Arial,sans-serif}html[
 .wavy-google-ads-image img{display:block;width:100%;height:auto}
 .wavy-google-ads-image figcaption{padding:6px 9px;font-size:8px;color:#76829a}
 @media(max-width:720px){.wavy-google-ads{padding:10px}.wavy-google-ads .campaign-proof-heading h4{font-size:14px}.wavy-google-ads>p{font-size:8px}}
+
+/* Client insight panels */
+.alabd-growth{margin-top:13px;padding:10px;background:#f5f7fb;border:1px solid #e5eaf2;border-radius:4px}
+.alabd-growth-head>label{font-size:7px;letter-spacing:.8px;color:#5373b9;background:#edf2ff;padding:4px 6px;font-weight:800}
+.alabd-growth-head h4{font-size:15px;color:var(--navy);margin:8px 0 2px}
+.alabd-growth-head p{font-size:8px;color:#68758e;margin:0}
+.alabd-growth-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:8px}
+.alabd-growth-stats span{display:flex;flex-direction:column;gap:2px;padding:6px;background:white;color:#71809a;font-size:7px;line-height:1.35}
+.alabd-growth-stats b{font-size:11px;color:var(--navy)}
+.alabd-growth-image{margin:8px 0 0;background:white;border:1px solid #e2e7ef;border-radius:3px;overflow:hidden}
+.alabd-growth-image img{display:block;width:100%;height:auto;max-height:230px;object-fit:contain}
+.alabd-growth-image figcaption{padding:5px 7px;color:#77839a;font-size:7px}
+.wavy-google-analytics{margin-top:15px;padding:12px;background:#f4f6fa;border:1px solid #e2e7ef;border-radius:4px}
+.wavy-google-analytics .campaign-proof-heading h4{font-size:15px}
+.wavy-google-analytics-image{margin:10px 0 0;background:#fff;border:1px solid #e0e5ed;border-radius:4px;overflow:hidden}
+.wavy-google-analytics-image img{display:block;width:100%;height:auto}
+.wavy-google-analytics-image figcaption{padding:6px 8px;color:#758098;font-size:8px}
+.screens .screen small+small{margin-top:3px}
+@media(max-width:720px){.alabd-growth-stats{grid-template-columns:1fr 1fr}.alabd-growth-image img{max-height:200px}.wavy-google-analytics{padding:9px}.wavy-google-analytics .campaign-proof-heading h4{font-size:14px}}
