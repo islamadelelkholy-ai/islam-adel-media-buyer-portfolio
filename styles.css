@@ -26,3 +26,35 @@ html[dir=rtl] body{font-family:"Noto Sans Arabic","Inter",Arial,sans-serif}html[
 .training-grid .with-logo{min-height:174px;align-content:start}
 .course-logo{display:block;width:72px;height:72px;object-fit:contain;border-radius:8px;background:#050505;margin-bottom:7px}
 @media(max-width:720px){.menu-button{display:inline-flex}.training-grid .with-logo{min-height:165px}}
+
+/* Client logos and recent work */
+.danat-logo{overflow:hidden}
+.danat-logo img{width:100%;height:98px;object-fit:contain;background:white}
+.danat-mark img{width:min(86%,180px);height:126px;object-fit:contain;background:white;border-radius:6px}
+.wavy-creative{margin:14px 0 0;overflow:hidden;border:1px solid #e7ebf1;border-radius:4px;background:#fff}
+.wavy-creative img{display:block;width:100%;max-height:260px;object-fit:cover;object-position:center 50%}
+.wavy-creative figcaption{padding:7px 10px;color:#758098;font-size:8px}
+.campaign-proof-block{margin-top:14px;padding:12px;background:#f5f7fb;border:1px solid #e4e9f1;border-radius:4px}
+.campaign-proof-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.campaign-proof-heading label{font-size:7px;letter-spacing:1px;color:#5373b9;font-weight:800}
+.campaign-proof-heading h4{margin:4px 0 0;color:var(--navy);font-size:14px}
+.campaign-proof-heading>span{font-size:7px;color:#6b7892;background:#e9eef8;padding:4px 6px;border-radius:3px}
+.campaign-proof-block>p{font-size:9px;color:#67748d;margin:7px 0}
+.campaign-proof-image{margin:8px 0 0;background:white}
+.campaign-proof-image img{display:block;width:100%;height:auto;border:1px solid #e1e6ee;border-radius:3px}
+.campaign-proof-image figcaption{font-size:7px;color:#7a8499;margin-top:4px}
+.game-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:9px;padding:8px;background:white}
+.game-stats span{display:flex;flex-direction:column;gap:2px;padding:6px;background:#f5f7fb;color:#68758e;font-size:7px;line-height:1.35}
+.game-stats b{font-size:10px;color:var(--navy)}
+@media(max-width:720px){.danat-mark img{height:98px;width:min(80%,190px)}.wavy-creative img{max-height:210px}.campaign-proof-block{padding:9px}.game-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Wavy Google Ads proof */
+.wavy-google-ads{margin-top:15px;padding:14px;background:#f4f6fa;border:1px solid #e2e7ef;border-radius:4px}
+.wavy-google-ads .campaign-proof-heading{align-items:center}
+.wavy-google-ads .campaign-proof-heading h4{font-size:16px}
+.wavy-google-ads .campaign-proof-heading>span{white-space:nowrap}
+.wavy-google-ads>p{font-size:9px;line-height:1.5;color:#61708a;margin:9px 0 0}
+.wavy-google-ads-image{margin:11px 0 0;background:#fff;border:1px solid #dfe5ee;border-radius:4px;overflow:hidden}
+.wavy-google-ads-image img{display:block;width:100%;height:auto}
+.wavy-google-ads-image figcaption{padding:6px 9px;font-size:8px;color:#76829a}
+@media(max-width:720px){.wavy-google-ads{padding:10px}.wavy-google-ads .campaign-proof-heading h4{font-size:14px}.wavy-google-ads>p{font-size:8px}}
